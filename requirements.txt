@@ -1,0 +1,20 @@
+# COE305 Project II - pinned library versions
+# Python 3.11.9 (pyenv), virtual environment in .venv, Jupyter kernel "coe305-p2"
+# Hardware: MacBook Air, Apple M5, 10 CPU cores, 16 GB RAM, macOS 27.0; TensorFlow runs on CPU only
+#
+# Setup:
+#   ~/.pyenv/versions/3.11.9/bin/python -m venv .venv
+#   .venv/bin/python -m pip install -r requirements.txt
+#   .venv/bin/python -m ipykernel install --user --name coe305-p2 --display-name "Python (coe305-p2)"
+tensorflow==2.21.0
+keras==3.15.1
+scikit-learn==1.9.1
+scipy==1.17.1
+numpy==2.4.6
+pandas==3.1.1
+matplotlib==3.11.2
+reportlab==5.1.2
+jupyter==1.1.1
+jupyterlab==4.6.6
+notebook==7.6.5
+ipykernel==7.4.0

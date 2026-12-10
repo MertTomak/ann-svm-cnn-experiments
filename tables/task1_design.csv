@@ -1,0 +1,3 @@
+Problem,Input neurons,Output neurons,Output activation,Loss,Prediction,Model choice on validation
+Dry Bean (7 classes),16,7,softmax,sparse categorical cross-entropy,class with the highest probability,macro-F1 (higher is better)
+Concrete (regression),8,1,linear (none),mean squared error (MSE),"output value, converted back to MPa",RMSE in MPa (lower is better)

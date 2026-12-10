@@ -1,0 +1,13 @@
+Item,Value
+Python,3.11.9
+TensorFlow,2.21.0
+Keras,3.15.1
+scikit-learn,1.9.1
+NumPy,2.4.6
+pandas,3.1.1
+Matplotlib,3.11.2
+Operating system,macOS 27.0 (arm64)
+CPU,Apple M5
+CPU cores,10
+RAM,16 GB
+TensorFlow devices,CPU

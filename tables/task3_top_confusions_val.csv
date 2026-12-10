@@ -1,0 +1,21 @@
+Model,True digit,Predicted as,Count
+"Best original CNN (CNN 2, reused)",8,5,4
+"Best original CNN (CNN 2, reused)",7,1,4
+"Best original CNN (CNN 2, reused)",9,8,3
+"Best original CNN (CNN 2, reused)",8,1,3
+"Best original CNN (CNN 2, reused)",4,9,3
+CNN + ANN,8,5,4
+CNN + ANN,7,1,4
+CNN + ANN,9,8,3
+CNN + ANN,8,1,3
+CNN + ANN,4,6,3
+CNN + SVM,8,5,4
+CNN + SVM,9,8,3
+CNN + SVM,1,7,3
+CNN + SVM,5,8,3
+CNN + SVM,8,1,2
+CNN + RF,8,5,8
+CNN + RF,9,8,5
+CNN + RF,8,9,3
+CNN + RF,5,8,3
+CNN + RF,7,9,3

@@ -1,0 +1,5 @@
+Dataset,Task,Rows,Features,Target,Missing values,Constant features,Duplicate rows,Majority-class accuracy
+Dry Bean,ANN classification,13611,16,7 bean varieties,0,0,68,0.2605
+Concrete,ANN regression,1030,8,compressive strength (MPa),0,0,25,–
+Ionosphere,SVM classification,351,34,good / bad radar return,0,1,1,0.641
+MNIST (sample),CNN classification,10000,784,digit 0-9,0,109,0,0.1

@@ -1,0 +1,27 @@
+Model,Layer,Type,Output shape,Trainable params,Calculation,Receptive field (pixels),Multiply-adds per image
+CNN 1,image,Input,28 × 28 × 1,0,–,1,0
+CNN 1,block1_conv,Conv2D,28 × 28 × 16,160,3·3·1·16 + 16,3,112896
+CNN 1,block1_pool,MaxPooling2D,14 × 14 × 16,0,no weights,4,0
+CNN 1,block2_conv,Conv2D,14 × 14 × 32,4640,3·3·16·32 + 32,8,903168
+CNN 1,block2_pool,MaxPooling2D,7 × 7 × 32,0,no weights,10,0
+CNN 1,gap,GlobalAveragePooling2D,32,0,no weights,whole image,0
+CNN 1,head_dense,Dense,64,2112,32·64 + 64,whole image,2048
+CNN 1,output,Dense,10,650,64·10 + 10,whole image,640
+CNN 2,image,Input,28 × 28 × 1,0,–,1,0
+CNN 2,block1_conv,Conv2D,28 × 28 × 16,160,3·3·1·16 + 16,3,112896
+CNN 2,block1_pool,MaxPooling2D,14 × 14 × 16,0,no weights,4,0
+CNN 2,block2_conv,Conv2D,14 × 14 × 32,4640,3·3·16·32 + 32,8,903168
+CNN 2,block2_pool,MaxPooling2D,7 × 7 × 32,0,no weights,10,0
+CNN 2,block3_conv,Conv2D,7 × 7 × 64,18496,3·3·32·64 + 64,18,903168
+CNN 2,block3_pool,MaxPooling2D,3 × 3 × 64,0,no weights,22,0
+CNN 2,gap,GlobalAveragePooling2D,64,0,no weights,whole image,0
+CNN 2,head_dense,Dense,64,4160,64·64 + 64,whole image,4096
+CNN 2,output,Dense,10,650,64·10 + 10,whole image,640
+CNN 3,image,Input,28 × 28 × 1,0,–,1,0
+CNN 3,block1_conv,Conv2D,28 × 28 × 32,320,3·3·1·32 + 32,3,225792
+CNN 3,block1_pool,MaxPooling2D,14 × 14 × 32,0,no weights,4,0
+CNN 3,block2_conv,Conv2D,14 × 14 × 64,18496,3·3·32·64 + 64,8,3612672
+CNN 3,block2_pool,MaxPooling2D,7 × 7 × 64,0,no weights,10,0
+CNN 3,gap,GlobalAveragePooling2D,64,0,no weights,whole image,0
+CNN 3,head_dense,Dense,64,4160,64·64 + 64,whole image,4096
+CNN 3,output,Dense,10,650,64·10 + 10,whole image,640

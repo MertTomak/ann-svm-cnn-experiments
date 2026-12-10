@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# Downloaded data cache (MNIST); the notebook re-downloads it
+data/
+
+# Jupyter / Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

@@ -1,0 +1,4 @@
+Feature,Distinct values,Min,Max
+Attribute1,2,0.0,1.0
+Attribute2,1,0.0,0.0
+Attribute3 ... Attribute34,continuous,-1.0,1.0
